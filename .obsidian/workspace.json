@@ -115,7 +115,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Welkom.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -134,7 +133,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Welkom.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -177,7 +175,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Welkom.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -201,10 +198,11 @@
       "daily-notes:Open de notitie van vandaag": false,
       "templates:Sjabloon invoegen": false,
       "command-palette:Open opdrachtenpaneel": false,
-      "bases:Nieuwe basis maken": false
+      "bases:Nieuwe basis maken": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "3db769dbb7d852b3",
+  "active": "3567676afd3a61bd",
   "lastOpenFiles": [
     "Welkom.md"
   ]
